@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Projetos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Projetos</h2>
+  <button onclick="abrirCriacao()">+ Criar Projeto</button>
+</header>
+
+<div id="criarProjetoBox" class="card modal">
+  <h3>Novo Projeto</h3>
+  <input id="nomeProjetoInput" placeholder="Nome do projeto">
+  <button onclick="confirmarCriacao()">Criar</button>
+  <button onclick="fecharCriacao()">Cancelar</button>
+</div>
+
+<div id="confirmarExclusaoBox" class="card modal">
+  <h3>Excluir Projeto</h3>
+  <p id="textoExclusao"></p>
+  <button onclick="confirmarExclusao()">Excluir</button>
+  <button onclick="cancelarExclusao()">Cancelar</button>
+</div>
+
+<section id="listaProjetos"></section>
+
+<script src="script.js"></script>
+</body>
+</html>

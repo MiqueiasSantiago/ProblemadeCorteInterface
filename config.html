@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Configuração do Projeto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Configuração do Projeto</h2>
+
+<section id="etapaConfig" class="card">
+  <h3>1️⃣ Configuração do Projeto</h3>
+
+  <label>Algoritmo</label>
+  <select id="algoritmo">
+    <option value="">Selecione</option>
+    <option value="genetico">Genético</option>
+    <option value="heuristico">Heurístico</option>
+  </select>
+
+  <label>Tipo de Corte</label>
+  <select id="tipoCorte">
+    <option value="">Selecione</option>
+    <option value="guilhotinado">Guilhotinado</option>
+    <option value="nao-guilhotinado">Não Guilhotinado</option>
+  </select>
+
+  <label>Largura da Placa</label>
+  <input type="number" id="placaL">
+
+  <label>Comprimento da Placa</label>
+  <input type="number" id="placaC">
+
+  <button onclick="irParaPecas()">Salvar e ir para Peças</button>
+  <button onclick="cancelarEdicao()">Cancelar</button>
+</section>
+
+<section id="etapaPecas" class="card" style="display:none">
+  <h3>2️⃣ Adição de Peças</h3>
+
+  <input id="largura" placeholder="Largura da peça">
+  <input id="comprimento" placeholder="Comprimento da peça">
+  <input id="quantidade" placeholder="Quantidade">
+
+  <button id="btnSalvarPeca" onclick="salvarOuAtualizarPeca()">Adicionar Peça</button>
+
+  <ul id="listaPecas"></ul>
+
+  <button onclick="salvarProjeto()">Salvar Projeto</button>
+  <button onclick="cancelarEdicao()">Cancelar</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
